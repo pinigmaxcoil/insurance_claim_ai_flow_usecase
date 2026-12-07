@@ -1,0 +1,234 @@
+{
+  "case_id": "PA-2025-847291",
+  "patient": {
+    "name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "mrn": "847291"
+  },
+  "request": {
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "cpt_codes": [
+      "31629",
+      "31632",
+      "77012"
+    ],
+    "requested_date": "2025-12-10"
+  },
+  "clinical_summary": {
+    "finding": "Suspicious right upper lobe pulmonary nodule",
+    "nodule_size": "18 x 15 mm",
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "fev1_percent": 62,
+    "dlco_percent": 58,
+    "coagulation_status": "Normal"
+  },
+  "recommendation": {
+    "status": "APPROVE",
+    "reason": "The clinical findings support the requested robotic-assisted transbronchial lung biopsy for a suspicious 18mm Lung-RADS 4B, FDG-avid right upper lobe nodule with high malignancy risk. The robotic transbronchial approach is clinically indicated to access this peripheral lesion while minimizing the heightened risk of pneumothorax associated with transthoracic biopsy in a patient with moderate COPD."
+  },
+  "review": {
+    "requesting_physician": "David Chen, MD",
+    "facility": "UC Davis Medical Center, Sacramento, CA",
+    "diagnoses": [
+      "R91.1 - Solitary pulmonary nodule",
+      "F17.211 - Nicotine dependence, cigarettes, in remission",
+      "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+      "Z77.22 - Contact with and exposure to environmental tobacco smoke"
+    ],
+    "nodule_location": "right upper lobe, posterior segment",
+    "nodule_characteristics": "part-solid nodule with spiculated margins, 12mm solid component, and 6mm ground-glass component",
+    "pet_ct_result": "FDG-avid RUL nodule, SUVmax 4.2",
+    "malignancy_risk": "68% (Brock Model)",
+    "procedure_rationale": "Robotic bronchoscopy was chosen over CT-guided transthoracic needle biopsy to minimize the risk of pneumothorax in the setting of underlying COPD, to provide optimal navigation for a peripheral airway lesion, and to avoid immediate surgical resection for an unconfirmed malignancy.",
+    "criteria": [
+      {
+        "criterion_id": "suspicious_nodule",
+        "status": "met",
+        "rationale": "A 18 x 15 mm part-solid nodule in the right upper lobe posterior segment is classified as Lung-RADS 4B and demonstrated FDG avidity on PET-CT with an SUVmax of 4.2, indicating suspicion for malignancy.",
+        "citations": [
+          {
+            "file_name": "03_CT_Chest_Report (1).pdf",
+            "page": 2,
+            "quote": "Lung-RADS Category: 4B"
+          },
+          {
+            "file_name": "03_CT_Chest_Report (1).pdf",
+            "page": 2,
+            "quote": "This is highly suspicious for primary lung malignancy."
+          },
+          {
+            "file_name": "02_Clinical_Notes_H_and_P.pdf",
+            "page": 1,
+            "quote": "Follow-up PET-CT on 10/28/2025 showed the nodule to be FDG-avid with SUVmax of 4.2, which raises concern for malignancy."
+          }
+        ]
+      },
+      {
+        "criterion_id": "tissue_sampling_recommended",
+        "status": "met",
+        "rationale": "Both the interpreting radiologist on the CT report and the treating pulmonologist in the consultation note recommend tissue sampling.",
+        "citations": [
+          {
+            "file_name": "03_CT_Chest_Report (1).pdf",
+            "page": 2,
+            "quote": "Recommendation: PET-CT and tissue sampling recommended."
+          },
+          {
+            "file_name": "02_Clinical_Notes_H_and_P.pdf",
+            "page": 3,
+            "quote": "Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance."
+          }
+        ]
+      },
+      {
+        "criterion_id": "procedure_matches_findings",
+        "status": "met",
+        "rationale": "The peripheral nodule in RUL segment 2 requires navigational guidance, and the robotic-assisted transbronchial approach is justified to reduce pneumothorax risk compared to transthoracic needle biopsy given underlying COPD with moderate obstruction.",
+        "citations": [
+          {
+            "file_name": "02_Clinical_Notes_H_and_P.pdf",
+            "page": 3,
+            "quote": "This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD)"
+          }
+        ]
+      },
+      {
+        "criterion_id": "no_clear_contraindication",
+        "status": "met",
+        "rationale": "Coagulation parameters (PT 12.1 s, INR 1.0, PTT 28.4 s) and platelet count (245 x10³/µL) are within normal reference ranges, and spirometry shows acceptable pulmonary reserve (FEV1 62% predicted) to tolerate bronchoscopy under general anesthesia.",
+        "citations": [
+          {
+            "file_name": "04_Laboratory_Results (1).pdf",
+            "page": 2,
+            "quote": "All values within normal limits. Patient is suitable for invasive procedures from a hematologic and metabolic standpoint."
+          },
+          {
+            "file_name": "05_Pulmonary_Function_Tests (1).pdf",
+            "page": 2,
+            "quote": "From a pulmonary function standpoint, patient would tolerate bronchoscopic procedures. FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions."
+          }
+        ]
+      }
+    ],
+    "discrepancies": [
+      {
+        "description": "CPT code 31632 (bronchoscopy with transbronchial lung biopsy, each additional lobe) was requested, but clinical notes and imaging document only a single nodule targeted for biopsy in the right upper lobe.",
+        "severity": "minor",
+        "citations": [
+          {
+            "file_name": "01_Prior_Auth_Request_Form.pdf",
+            "page": 1,
+            "quote": "31632 - Bronchoscopy with transbronchial lung biopsy, each additional lobe"
+          },
+          {
+            "file_name": "02_Clinical_Notes_H_and_P.pdf",
+            "page": 3,
+            "quote": "18mm part-solid nodule in RUL posterior segment"
+          }
+        ]
+      },
+      {
+        "description": "The prior authorization request form indicates that a PET-CT report was attached, but only the clinical note citing PET-CT results was provided; the separate imaging report itself is missing.",
+        "severity": "minor",
+        "citations": [
+          {
+            "file_name": "01_Prior_Auth_Request_Form.pdf",
+            "page": 2,
+            "quote": "■ PET-CT scan report (10/28/2025)"
+          }
+        ]
+      },
+      {
+        "description": "Patient age is stated as 72 on the prior authorization form and clinical notes, but the pulmonary function report dated 11/05/2025 calculates age as 73 based on the DOB 03/15/1952.",
+        "severity": "minor",
+        "citations": [
+          {
+            "file_name": "01_Prior_Auth_Request_Form.pdf",
+            "page": 1,
+            "quote": "72-year-old female"
+          },
+          {
+            "file_name": "05_Pulmonary_Function_Tests (1).pdf",
+            "page": 1,
+            "quote": "DOB: 03/15/1952 (Age: 73)"
+          }
+        ]
+      }
+    ],
+    "checks": [
+      {
+        "name": "documents_readable",
+        "passed": true,
+        "detail": "All documents were read."
+      },
+      {
+        "name": "required_documents_present",
+        "passed": true,
+        "detail": "All required documents."
+      },
+      {
+        "name": "same_patient_everywhere",
+        "passed": true,
+        "detail": "Identifiers match."
+      },
+      {
+        "name": "every_criterion_assessed",
+        "passed": true,
+        "detail": "All criteria assessed."
+      },
+      {
+        "name": "coagulation_normal",
+        "passed": true,
+        "detail": "Coagulation: Normal"
+      }
+    ],
+    "documents": [
+      {
+        "file_name": "01_Prior_Auth_Request_Form.pdf",
+        "document_type": "prior_auth_form",
+        "patient_name": "JOHNSON, MARGARET A.",
+        "date_of_birth": "03/15/1952",
+        "mrn": null
+      },
+      {
+        "file_name": "02_Clinical_Notes_H_and_P.pdf",
+        "document_type": "clinical_notes",
+        "patient_name": "JOHNSON, MARGARET A.",
+        "date_of_birth": "03/15/1952",
+        "mrn": "847291"
+      },
+      {
+        "file_name": "03_CT_Chest_Report (1).pdf",
+        "document_type": "imaging_report",
+        "patient_name": "JOHNSON, MARGARET A.",
+        "date_of_birth": "03/15/1952",
+        "mrn": "847291"
+      },
+      {
+        "file_name": "04_Laboratory_Results (1).pdf",
+        "document_type": "lab_results",
+        "patient_name": "JOHNSON, MARGARET A.",
+        "date_of_birth": "03/15/1952",
+        "mrn": "847291"
+      },
+      {
+        "file_name": "05_Pulmonary_Function_Tests (1).pdf",
+        "document_type": "pulmonary_function_test",
+        "patient_name": "JOHNSON, MARGARET A.",
+        "date_of_birth": "03/15/1952",
+        "mrn": "847291"
+      }
+    ],
+    "unreadable_documents": {}
+  },
+  "run": {
+    "policy": "robotic-lung-biopsy@1.0",
+    "prompt_version": "extract_case.v1",
+    "model": "gemini-3.8-flash",
+    "input_tokens": 6686,
+    "output_tokens": 2675,
+    "latency_ms": 66137,
+    "generated_at": "2026-12-06T08:23:20.797337Z"
+  }
+}
