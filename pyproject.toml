@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prior-auth"
+version = "0.1.0"
+description = "AI-assisted review of medical prior-authorization requests"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=3.7",
+    "pydantic>=2.14",
+    "pydantic-settings>=2.16",
+    "pypdf>=7.2",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.68"]
+dev = ["pytest>=9.2", "ruff>=0.17"]
+
+[project.scripts]
+prior-auth = "prior_auth.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+prior_auth = ["prompts/*.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+cache-dir = ".venv/.ruff_cache"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short -p no:cacheprovider"

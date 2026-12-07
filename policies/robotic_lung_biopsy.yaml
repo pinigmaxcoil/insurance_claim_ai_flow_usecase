@@ -1,0 +1,35 @@
+id: robotic-lung-biopsy
+version: "1.0"
+procedure: Robotic-Assisted Transbronchial Lung Biopsy
+
+required_documents:
+  - prior_auth_form
+  - clinical_notes
+  - imaging_report
+  - lab_results
+  - pulmonary_function_test
+
+criteria:
+  - id: suspicious_nodule
+    description: A suspicious pulmonary nodule that requires further workup is documented.
+    guidance: >
+      Look for Lung-RADS 4A, 4B or 4X, an FDG-avid nodule on PET-CT, or an explicit
+      statement by the radiologist or treating physician that malignancy is suspected.
+
+  - id: tissue_sampling_recommended
+    description: A physician recommends tissue sampling of the nodule.
+    guidance: >
+      The recommendation must appear in the clinical documents themselves (imaging
+      report or physician note), not only in the request form.
+
+  - id: procedure_matches_findings
+    description: The requested procedure fits the findings and the patient's condition.
+    guidance: >
+      Consider the lesion location and why this approach was chosen over alternatives
+      such as CT-guided transthoracic biopsy, surgery or surveillance.
+
+  - id: no_clear_contraindication
+    description: Pre-procedure tests do not show a clear contraindication.
+    guidance: >
+      Review coagulation, blood counts and pulmonary function. Pending workup such as
+      an EKG is not a contraindication by itself.

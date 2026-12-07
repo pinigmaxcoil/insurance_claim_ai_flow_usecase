@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+
+# Case outputs and run logs belong to a case; they stay on this machine
+output/
+logs/
+.ipynb_checkpoints/
+
+# Assignment materials (brief and source documents, kept local)
+materials/
+
+# Secrets
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+solution/interview_prep.md
